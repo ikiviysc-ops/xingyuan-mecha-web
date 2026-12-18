@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="data:," />
+    <title>星渊机甲·放置爆装</title>
+    <link rel="stylesheet" href="./main.css" />
+  </head>
+  <body>
+    <div data-generated-space-root=""></div>
+    <script>
+      (async () => {
+        const names = ['part-0.txt', 'part-1.txt', 'part-2.txt', 'part-3.txt', 'part-4.txt', 'part-5.txt'];
+        const texts = await Promise.all(names.map(n => fetch('./' + n).then(r => r.text())));
+        const url = URL.createObjectURL(new Blob([texts.join('')], { type: 'text/javascript' }));
+        const s = document.createElement('script'); s.src = url; document.body.appendChild(s);
+      })();
+    </script>
+  </body>
+</html>
